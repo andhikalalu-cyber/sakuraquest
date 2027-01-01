@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kebijakan Privasi SakuraQuest</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.65; color: #FAF6EE; background: #001B3C; margin: 0; padding: 24px; }
+    main { max-width: 760px; margin: 0 auto; }
+    h1, h2 { color: #85E1BB; }
+    h1 { font-size: 28px; }
+    h2 { font-size: 20px; margin-top: 32px; }
+    p, li { color: #FAF6EE; }
+    .muted { color: #909DA9; }
+    code { background: #01274F; padding: 2px 6px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Kebijakan Privasi SakuraQuest</h1>
+  <p class="muted">Terakhir diperbarui: 20 Desember 2026</p>
+
+  <p>SakuraQuest adalah aplikasi belajar bahasa Jepang offline-first. Kami menghormati privasi Anda. Dokumen ini menjelaskan data apa yang disimpan aplikasi, mengapa kami menyimpannya, dan pilihan yang Anda miliki.</p>
+
+  <h2>1. Data yang kami kumpulkan</h2>
+  <ul>
+    <li><strong>Data profil yang Anda masukkan:</strong> nama, kelas belajar (N5/N4), dan minat belajar. Diperlukan untuk menyesuaikan materi dan menampilkan progres.</li>
+    <li><strong>Data progres belajar:</strong> poin (XP/Yen), streak dan tanggal belajar, butir kana/kosakata/grammar/kanji/dokkai/dialog yang sudah dipelajari, jadwal ulang SRS, status kuis harian, item avatar yang dimiliki/dipakai, dan riwayat bacaan.</li>
+    <li><strong>Data perangkat lokal:</strong> preferensi tema mode gelap/terang dan status onboarding. Semua ini disimpan di perangkat Anda dengan AsyncStorage.</li>
+    <li><strong>Identitas anonim (opsional):</strong> jika Anda menekan “Hubungkan”/“Sinkronisasi”, Supabase membuat akun anonim dengan ID unik tanpa email atau kata sandi. ID ini hanya dipakai untuk menyimpan profil dan progres Anda di cloud.</li>
+  </ul>
+
+  <h2>2. Data yang TIDAK kami kumpulkan</h2>
+  <ul>
+    <li>Tidak ada email, nomor telepon, alamat, kontak, foto, atau lokasi presisi.</li>
+    <li>Tidak ada mikrofon, rekaman suara, atau file audio yang diunggah. Fitur mendengarkan memakai text-to-speech bawaan perangkat (<code>expo-speech</code>); kualitas suara bergantung pada voice yang tersedia di perangkat Anda.</li>
+    <li>Tidak ada iklan, pelacakan iklan, analitik pihak ketiga, atau pembayaran. Status “Supporter” hanya demo lokal dan tidak membuka/mengunci materi.</li>
+  </ul>
+
+  <h2>3. Bagaimana data digunakan</h2>
+  <p>Data dipakai semata-mata untuk: (a) menampilkan dashboard, streak, dan progres; (b) memilih materi sesuai kelas aktif; (c) menjadwalkan pengulangan SRS; (d) menyinkronkan progres ke perangkat lain hanya jika Anda mengaktifkan fitur cloud.</p>
+
+  <h2>4. Penyimpanan dan keamanan</h2>
+  <p>Secara default aplikasi berjalan sepenuhnya lokal dan tetap berfungsi tanpa internet. Jika sinkronisasi diaktifkan, data dikirim ke Supabase melalui koneksi terenkripsi (HTTPS). Akses tabel dibatasi Row Level Security agar setiap akun anonim hanya dapat membaca dan menulis barisnya sendiri (<code>user_id = auth.uid()</code>).</p>
+
+  <h2>5. Pihak ketiga</h2>
+  <p><strong>Supabase</strong> digunakan sebagai penyedia autentikasi anonim dan basis data opsional untuk sinkronisasi. Kami tidak menjual atau membagikan data Anda kepada pihak lain.</p>
+
+  <h2>6. Pilihan Anda</h2>
+  <ul>
+    <li>Menolak sinkronisasi: cukup jangan menekan “Hubungkan”. Aplikasi tetap penuh digunakan secara lokal.</li>
+    <li>Menghapus data lokal: gunakan tombol “Reset Progres” di halaman Profil.</li>
+    <li>Meminta penghapusan data cloud: hubungi alamat di bawah bersama ID anonim Anda (terlihat di halaman Profil saat tersambung).</li>
+  </ul>
+
+  <h2>7. Anak-anak</h2>
+  <p>Aplikasi ini ditujukan untuk pembelajar bahasa Jepang umum dan tidak secara sengaja mengumpulkan data dari anak di bawah 13 tahun.</p>
+
+  <h2>8. Perubahan kebijakan</h2>
+  <p>Pembaruan akan diumumkan di dalam aplikasi dan pada halaman ini dengan tanggal terbaru.</p>
+
+  <h2>9. Kontak</h2>
+  <p>Email: <a href="mailto:andhikalalu@gmail.com" style="color:#FD584A">andhikalalu@gmail.com</a></p>
+</main>
+</body>
+</html>
